@@ -1,0 +1,7 @@
+sample_id,timestamp,sensor,value,threshold,status,state,event,reason
+SYN-B1,2026-01-01T08:00:00Z,voltage,49,50,open,NORMAL,NONE,
+SYN-B2,2026-01-01T09:00:00Z,voltage,50,50,open,NORMAL,NONE,
+SYN-B3,2026-01-01T10:00:00Z,voltage,51,50,open,ALERT,ALERT_RAISED,
+SYN-B4,2026-01-01T11:00:00Z,voltage,,50,open,FAULT,NONE,missing field
+SYN-B5,2026-01-01T12:00:00Z,voltage,60,50,open,ALERT,NONE,
+SYN-B6,2026-01-01T13:00:00Z,voltage,10,50,open,NORMAL,ALERT_CLEARED,

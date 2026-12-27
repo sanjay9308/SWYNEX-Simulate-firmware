@@ -1,0 +1,8 @@
+$ monitor tests/synthetic_constraints.csv output/T03.csv
+row  1  SYN-C1      voltage     value=101  thr=60   -> FAULT   value out of range
+row  2  SYN-C2      current     value=-1   thr=57   -> FAULT   value out of range
+row  3  SYN-C3      pressure    value=50   thr=56   -> FAULT   unknown sensor
+row  4  SYN-C4      voltage     value=abc  thr=48   -> FAULT   value is not an integer
+row  5  SYN-C5      voltage     value=50   thr=48   -> ALERT  ALERT_RAISED 
+SUMMARY total=5 normal=0 alert=1 fault=4
+exit code: 1

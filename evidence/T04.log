@@ -1,0 +1,9 @@
+$ monitor tests/synthetic_boundary.csv output/T04.csv
+row  1  SYN-B1      voltage     value=49   thr=50   -> NORMAL  
+row  2  SYN-B2      voltage     value=50   thr=50   -> NORMAL  
+row  3  SYN-B3      voltage     value=51   thr=50   -> ALERT  ALERT_RAISED 
+row  4  SYN-B4      voltage     value=     thr=50   -> FAULT   missing field
+row  5  SYN-B5      voltage     value=60   thr=50   -> ALERT   
+row  6  SYN-B6      voltage     value=10   thr=50   -> NORMAL ALERT_CLEARED 
+SUMMARY total=6 normal=3 alert=2 fault=1
+exit code: 1

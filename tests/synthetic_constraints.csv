@@ -1,0 +1,6 @@
+sample_id,timestamp,sensor,value,threshold,status
+SYN-C1,2026-01-01T08:00:00Z,voltage,101,60,open
+SYN-C2,2026-01-01T09:00:00Z,current,-1,57,open
+SYN-C3,2026-01-01T10:00:00Z,pressure,50,56,open
+SYN-C4,2026-01-01T11:00:00Z,voltage,abc,48,open
+SYN-C5,2026-01-01T12:00:00Z,voltage,50,48,open

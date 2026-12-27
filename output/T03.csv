@@ -1,0 +1,6 @@
+sample_id,timestamp,sensor,value,threshold,status,state,event,reason
+SYN-C1,2026-01-01T08:00:00Z,voltage,101,60,open,FAULT,NONE,value out of range
+SYN-C2,2026-01-01T09:00:00Z,current,-1,57,open,FAULT,NONE,value out of range
+SYN-C3,2026-01-01T10:00:00Z,pressure,50,56,open,FAULT,NONE,unknown sensor
+SYN-C4,2026-01-01T11:00:00Z,voltage,abc,48,open,FAULT,NONE,value is not an integer
+SYN-C5,2026-01-01T12:00:00Z,voltage,50,48,open,ALERT,ALERT_RAISED,

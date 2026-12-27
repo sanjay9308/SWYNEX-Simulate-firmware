@@ -1,0 +1,3 @@
+$ monitor tests/synthetic_empty.csv output/T02a.csv
+error: input is empty or header is wrong
+exit code: 2

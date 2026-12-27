@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,exit=0; rows=24; alert=13; matching=24,exit=0; rows=24; alert=13; matching=24,PASS,evidence/T01.log; output/simulation-output.csv
+T02,Missing or empty input,empty exit=2 rows=0; missing exit=1 states=FAULT/FAULT/FAULT,empty exit=2 rows=0; missing exit=1 states=FAULT/FAULT/FAULT,PASS,evidence/T02a.log; evidence/T02b.log; output/T02b.csv
+T03,Constraint violation,exit=1; states=FAULT/FAULT/FAULT/FAULT/ALERT,exit=1; states=FAULT/FAULT/FAULT/FAULT/ALERT,PASS,evidence/T03.log; output/T03.csv
+T04,Threshold boundary and transitions,NORMAL:NONE NORMAL:NONE ALERT:ALERT_RAISED FAULT:NONE ALERT:NONE NORMAL:ALERT_CLEARED,NORMAL:NONE NORMAL:NONE ALERT:ALERT_RAISED FAULT:NONE ALERT:NONE NORMAL:ALERT_CLEARED,PASS,evidence/T04.log; output/T04.csv
+T05,Input file not found,exit=2; rows=0,exit=2; rows=0,PASS,evidence/T05.log
+T06,Supplied JSON matches CSV,records=24; identical=True,records=24; identical=True,PASS,data/mock-input.json; data/practice-data.csv

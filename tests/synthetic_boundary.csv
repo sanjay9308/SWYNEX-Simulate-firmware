@@ -1,0 +1,7 @@
+sample_id,timestamp,sensor,value,threshold,status
+SYN-B1,2026-01-01T08:00:00Z,voltage,49,50,open
+SYN-B2,2026-01-01T09:00:00Z,voltage,50,50,open
+SYN-B3,2026-01-01T10:00:00Z,voltage,51,50,open
+SYN-B4,2026-01-01T11:00:00Z,voltage,,50,open
+SYN-B5,2026-01-01T12:00:00Z,voltage,60,50,open
+SYN-B6,2026-01-01T13:00:00Z,voltage,10,50,open

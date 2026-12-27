@@ -1,0 +1,6 @@
+$ monitor tests/synthetic_missing_fields.csv output/T02b.csv
+row  1  SYN-M1      voltage     value=     thr=60   -> FAULT   missing field
+row  2  SYN-M2      current     value=14   thr=     -> FAULT   missing field
+row  3  SYN-M3      temperature value=71   thr=56   -> FAULT   wrong number of fields
+SUMMARY total=3 normal=0 alert=0 fault=3
+exit code: 1

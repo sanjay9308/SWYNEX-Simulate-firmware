@@ -1,0 +1,4 @@
+sample_id,timestamp,sensor,value,threshold,status,state,event,reason
+SYN-M1,2026-01-01T08:00:00Z,voltage,,60,open,FAULT,NONE,missing field
+SYN-M2,2026-01-01T09:00:00Z,current,14,,open,FAULT,NONE,missing field
+SYN-M3,2026-01-01T10:00:00Z,temperature,71,56,,FAULT,NONE,wrong number of fields

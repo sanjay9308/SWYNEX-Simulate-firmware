@@ -1,0 +1,19 @@
+T01 PASS  Normal input
+    expected: exit=0; rows=24; alert=13; matching=24
+    observed: exit=0; rows=24; alert=13; matching=24
+T02 PASS  Missing or empty input
+    expected: empty exit=2 rows=0; missing exit=1 states=FAULT/FAULT/FAULT
+    observed: empty exit=2 rows=0; missing exit=1 states=FAULT/FAULT/FAULT
+T03 PASS  Constraint violation
+    expected: exit=1; states=FAULT/FAULT/FAULT/FAULT/ALERT
+    observed: exit=1; states=FAULT/FAULT/FAULT/FAULT/ALERT
+T04 PASS  Threshold boundary and transitions
+    expected: NORMAL:NONE NORMAL:NONE ALERT:ALERT_RAISED FAULT:NONE ALERT:NONE NORMAL:ALERT_CLEARED
+    observed: NORMAL:NONE NORMAL:NONE ALERT:ALERT_RAISED FAULT:NONE ALERT:NONE NORMAL:ALERT_CLEARED
+T05 PASS  Input file not found
+    expected: exit=2; rows=0
+    observed: exit=2; rows=0
+T06 PASS  Supplied JSON matches CSV
+    expected: records=24; identical=True
+    observed: records=24; identical=True
+6/6 passed

@@ -1,0 +1,27 @@
+$ monitor data/practice-data.csv output/simulation-output.csv
+row  1  SAMPLE-0001 voltage     value=42   thr=60   -> NORMAL  
+row  2  SAMPLE-0002 current     value=14   thr=57   -> NORMAL  
+row  3  SAMPLE-0003 temperature value=71   thr=56   -> ALERT  ALERT_RAISED 
+row  4  SAMPLE-0004 voltage     value=87   thr=48   -> ALERT  ALERT_RAISED 
+row  5  SAMPLE-0005 temperature value=17   thr=48   -> NORMAL ALERT_CLEARED 
+row  6  SAMPLE-0006 temperature value=25   thr=57   -> NORMAL  
+row  7  SAMPLE-0007 temperature value=82   thr=59   -> ALERT  ALERT_RAISED 
+row  8  SAMPLE-0008 current     value=59   thr=42   -> ALERT  ALERT_RAISED 
+row  9  SAMPLE-0009 voltage     value=73   thr=50   -> ALERT   
+row 10  SAMPLE-0010 current     value=22   thr=40   -> NORMAL ALERT_CLEARED 
+row 11  SAMPLE-0011 voltage     value=36   thr=51   -> NORMAL ALERT_CLEARED 
+row 12  SAMPLE-0012 voltage     value=74   thr=57   -> ALERT  ALERT_RAISED 
+row 13  SAMPLE-0013 current     value=9    thr=57   -> NORMAL  
+row 14  SAMPLE-0014 voltage     value=56   thr=51   -> ALERT   
+row 15  SAMPLE-0015 temperature value=73   thr=40   -> ALERT   
+row 16  SAMPLE-0016 voltage     value=19   thr=54   -> NORMAL ALERT_CLEARED 
+row 17  SAMPLE-0017 temperature value=6    thr=41   -> NORMAL ALERT_CLEARED 
+row 18  SAMPLE-0018 current     value=72   thr=51   -> ALERT  ALERT_RAISED 
+row 19  SAMPLE-0019 temperature value=54   thr=53   -> ALERT  ALERT_RAISED 
+row 20  SAMPLE-0020 voltage     value=26   thr=52   -> NORMAL  
+row 21  SAMPLE-0021 temperature value=92   thr=52   -> ALERT   
+row 22  SAMPLE-0022 current     value=35   thr=50   -> NORMAL ALERT_CLEARED 
+row 23  SAMPLE-0023 current     value=52   thr=41   -> ALERT  ALERT_RAISED 
+row 24  SAMPLE-0024 temperature value=85   thr=52   -> ALERT   
+SUMMARY total=24 normal=11 alert=13 fault=0
+exit code: 0

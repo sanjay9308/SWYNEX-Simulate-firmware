@@ -1,0 +1,2 @@
+$ gcc -std=c11 -Wall -Wextra -Werror -o ./monitor src/main.c src/monitor.c src/sensor_sim.c
+exit code: 0
